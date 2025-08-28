@@ -1,0 +1,75 @@
+body {
+    font-family: 'Tajawal', Arial, sans-serif;
+    direction: rtl;
+    margin: 0;
+    background: #f8f9fa;
+    color: #222;
+}
+nav {
+    background: #007bff;
+    padding: 0.5em 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero {
+    background: #e9ecef;
+    text-align: center;
+    padding: 3em 1em 2em 1em;
+}
+.cta-buttons {
+    margin-top: 1.5em;
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+}
+.call-btn, .whatsapp-btn {
+    padding: 0.8em 1.5em;
+    border-radius: 5px;
+    font-size: 1.1em;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.call-btn {
+    background: #28a745;
+}
+.call-btn:hover {
+    background: #218838;
+}
+.whatsapp-btn {
+    background: #25d366;
+}
+.whatsapp-btn:hover {
+    background: #1ebe57;
+}
+section {
+    margin: 2em auto;
+    max-width: 700px;
+    background: #fff;
+    padding: 2em 1em;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+section h2 {
+    color: #007bff;
+    margin-bottom: 1em;
+}
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background: #007bff;
+    color: #fff;
+    margin-top: 2em;
+}
